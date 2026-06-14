@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Software Engineer & Full Stack Developer portfolio for Ramya Mittapally. Specializing in Java, Spring Boot, React, AWS, Kafka, and AI/ML integrations.">
+    <title>Ramya Mittapally | Software Engineer & Full Stack Developer</title>
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="#" class="logo">Ramya.M</a>
+            
+            <nav class="nav-links" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <button class="theme-toggle" id="theme-btn" aria-label="Toggle Theme">
+                    <i data-lucide="moon"></i>
+                </button>
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Mobile Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text reveal active">
+                <span class="subtitle">Welcome to my Portfolio</span>
+                <h1>Hi, I'm <span class="gradient-text">Ramya Mittapally</span></h1>
+                <div class="typing-container">
+                    <span id="typing-text"></span>
+                    <span class="cursor"></span>
+                </div>
+                <p class="bio">
+                    Software Engineer with over 3+ years of experience in building scalable full-stack applications and AI/ML integration solutions. Proficient in Java, Spring Boot, and React, with hands-on experience deploying microservices and real-time data solutions using Kafka and AWS.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        Get In Touch <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="Ramya_Mittapally__.pdf" download class="btn btn-secondary">
+                        Download CV <i data-lucide="download"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual reveal active">
+                <div class="spherical-blob"></div>
+                <div class="hero-visual-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-details glass-card reveal">
+                    <h3 style="margin-bottom: 1.5rem; font-size: 1.6rem;">Professional Summary</h3>
+                    <p>
+                        I am a passionate Full Stack Developer with a strong foundation in Computer Science, having completed my Master of Science in Computer Science Engineering with a 3.9 GPA at Rivier University. I specialize in building robust backend services using Java and Spring Boot, as well as modern, responsive frontends using React and Angular.
+                    </p>
+                    <p>
+                        My recent work includes deploying microservices, managing real-time data pipelines using Apache Kafka, and designing custom AI/ML integration solutions leveraging LangChain, Ollama (for local LLMs), and OpenAI/Hugging Face APIs. I thrive in agile environments where I can build end-to-end applications that solve real-world problems.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <span class="label">Location</span>
+                            <span class="value">Malden, MA, 02148</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Email</span>
+                            <span class="value"><a href="mailto:ramya999m@gmail.com" class="gradient-text">ramya999m@gmail.com</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Phone</span>
+                            <span class="value">737-272-8685</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Job Status</span>
+                            <span class="value">Open to Roles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-education glass-card reveal">
+                    <h3 style="margin-bottom: 1.5rem; font-size: 1.6rem;">Education</h3>
+                    <div class="education-timeline">
+                        <div class="edu-node">
+                            <span class="edu-date">Aug 2023 – May 2025</span>
+                            <h3>Master of Science in Computer Science Engineering</h3>
+                            <div class="edu-institution">Rivier University — Nashua, NH</div>
+                            <p style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                                GPA: <strong>3.9 / 4.0</strong><br>
+                                Coursework & Assistantships: Served as Teaching Assistant for Algorithms and Data Mining. Coursework in AI, Machine Learning (Deep Learning), Python, and Java.
+                            </p>
+                            <div class="coursework-tags">
+                                <span>Algorithms</span>
+                                <span>Data Mining</span>
+                                <span>Deep Learning</span>
+                                <span>AI & ML</span>
+                                <span>Java</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section" style="background-color: var(--bg-secondary); border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+        <div class="container">
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            <div class="skills-categories">
+                <!-- Languages Card -->
+                <div class="glass-card skill-category-card reveal">
+                    <h3><i data-lucide="code-2"></i> Languages</h3>
+                    <div class="skills-pills">
+                        <div class="skill-pill">Java</div>
+                        <div class="skill-pill">JavaScript</div>
+                        <div class="skill-pill">Python</div>
+                        <div class="skill-pill">SQL</div>
+                        <div class="skill-pill">HTML/CSS</div>
+                    </div>
+                </div>
+
+                <!-- Frameworks Card -->
+                <div class="glass-card skill-category-card reveal">
+                    <h3><i data-lucide="layers"></i> Frameworks & Libs</h3>
+                    <div class="skills-pills">
+                        <div class="skill-pill">Spring Boot</div>
+                        <div class="skill-pill">React</div>
+                        <div class="skill-pill">Angular</div>
+                        <div class="skill-pill">Node.js</div>
+                        <div class="skill-pill">Apache Kafka</div>
+                    </div>
+                </div>
+
+                <!-- Cloud & Database Card -->
+                <div class="glass-card skill-category-card reveal">
+                    <h3><i data-lucide="cloud"></i> Cloud & Services</h3>
+                    <div class="skills-pills">
+                        <div class="skill-pill">AWS (EC2, S3, RDS, Lambda)</div>
+                        <div class="skill-pill">PostgreSQL</div>
+                        <div class="skill-pill">MySQL</div>
+                        <div class="skill-pill">Heroku</div>
+                        <div class="skill-pill">Docker</div>
+                    </div>
+                </div>
+
+                <!-- AI/ML & Dev Card -->
+                <div class="glass-card skill-category-card reveal">
+                    <h3><i data-lucide="cpu"></i> AI/ML & Practices</h3>
+                    <div class="skills-pills">
+                        <div class="skill-pill">LangChain</div>
+                        <div class="skill-pill">Ollama (Local LLMs)</div>
+                        <div class="skill-pill">OpenAI / Hugging Face APIs</div>
+                        <div class="skill-pill">NLP</div>
+                        <div class="skill-pill">n8n Automation</div>
+                        <div class="skill-pill">Agile (JIRA)</div>
+                        <div class="skill-pill">CI/CD</div>
+                        <div class="skill-pill">Unit Testing</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Work <span>History</span></h2>
+            <div class="experience-timeline">
+                
+                <!-- DB Attic Studios -->
+                <div class="exp-item reveal">
+                    <div class="exp-dot"></div>
+                    <div class="exp-header">
+                        <span class="exp-date">Aug 2025 – Present</span>
+                        <h3>Software Engineer</h3>
+                        <div class="exp-company">DB Attic Studios — Bedford, NH</div>
+                    </div>
+                    <div class="exp-details">
+                        <ul>
+                            <li>Developed and tested user-facing interfaces for a web application using React, JavaScript, and HTML/CSS, ensuring responsive design, smooth functionality, and usability.</li>
+                            <li>Conducted comprehensive website testing, identifying and resolving bugs to enhance performance and deliver a smoother user experience.</li>
+                            <li>Leveraged Python for data mining and predictive analysis on historical datasets, uncovering trends and insights to support data-driven process improvements and decision-making.</li>
+                        </ul>
+                    </div>
+                    <div class="exp-skills-used">
+                        <span>React</span>
+                        <span>JavaScript</span>
+                        <span>Python</span>
+                        <span>HTML/CSS</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+
+                <!-- Robert Bosch -->
+                <div class="exp-item reveal">
+                    <div class="exp-dot"></div>
+                    <div class="exp-header">
+                        <span class="exp-date">Jan 2021 – Sep 2022</span>
+                        <h3>Software Engineer</h3>
+                        <div class="exp-company">Robert Bosch — Bengaluru, India</div>
+                    </div>
+                    <div class="exp-details">
+                        <ul>
+                            <li>Developed and maintained Spring Boot–based REST APIs and microservices for products applications using Java, JavaScript, Spring, JPA, and SQL in an agile development environment.</li>
+                            <li>Engineered and maintained high-traffic REST APIs reliably processing over 2,000 requests a day.</li>
+                            <li>Accelerated database performance by 40% through query optimization, refactoring, and bug resolution, resulting in faster response times.</li>
+                            <li>Implemented Web API Services and CRUD operations using HTTP verbs (GET, POST, PUT, DELETE) and used SoapUI to test the service.</li>
+                        </ul>
+                    </div>
+                    <div class="exp-skills-used">
+                        <span>Spring Boot</span>
+                        <span>Java</span>
+                        <span>JavaScript</span>
+                        <span>React</span>
+                        <span>MySQL</span>
+                        <span>REST APIs</span>
+                        <span>Git</span>
+                    </div>
+                </div>
+
+                <!-- Talchemy -->
+                <div class="exp-item reveal">
+                    <div class="exp-dot"></div>
+                    <div class="exp-header">
+                        <span class="exp-date">Dec 2019 – Dec 2020</span>
+                        <h3>Software Engineer</h3>
+                        <div class="exp-company">Talchemy — Bengaluru, India</div>
+                    </div>
+                    <div class="exp-details">
+                        <ul>
+                            <li>Designed a full-stack job portal application using Java for processing data and Angular as frontend. Integrated webpages and databases using SQL, achieving 25% fewer database errors.</li>
+                            <li>Used CSS and JavaScript to enhance UX visual presentation and ensure responsive, user-friendly designs.</li>
+                            <li>Actively involved in the SDLC from application requirements gathering to deployment (design, development, testing).</li>
+                        </ul>
+                    </div>
+                    <div class="exp-skills-used">
+                        <span>Java</span>
+                        <span>Angular</span>
+                        <span>React</span>
+                        <span>SQL</span>
+                        <span>Node.js</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <!-- VMT -->
+                <div class="exp-item reveal">
+                    <div class="exp-dot"></div>
+                    <div class="exp-header">
+                        <span class="exp-date">Oct 2018 – Nov 2019</span>
+                        <h3>Junior Developer</h3>
+                        <div class="exp-company">Virio Mania Technovate (VMT) — Hyderabad, India</div>
+                    </div>
+                    <div class="exp-details">
+                        <ul>
+                            <li>Created single-page applications (SPAs) for an employee dashboard using Angular and JavaScript, focusing on delivering responsive, dynamic user experiences with 60% smooth navigation and high performance.</li>
+                            <li>Enhanced user experience with rich UI elements and collaborated with backend teams for integration with server-side applications, ensuring compatibility across platforms.</li>
+                            <li>Developed dynamic and responsive client-side functionalities, utilizing frameworks/libraries such as jQuery, JSON, HTML5, and Angular.</li>
+                        </ul>
+                    </div>
+                    <div class="exp-skills-used">
+                        <span>Angular</span>
+                        <span>JavaScript</span>
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>SQL</span>
+                        <span>jQuery</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section" style="background-color: var(--bg-secondary); border-top: 1px solid var(--card-border); border-bottom: 1px solid var(--card-border);">
+        <div class="container">
+            <h2 class="section-title">Technical <span>Projects</span></h2>
+            <div class="projects-grid">
+                
+                <!-- Project 1: AI Agent Feed Search -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-card-header">
+                        <i data-lucide="search" class="project-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/RamyaMittapally/Ai-Agent-Job-search" target="_blank" title="GitHub Profile"><i data-lucide="github"></i></a>
+                            <a href="https://github.com/RamyaMittapally/Ai-Agent-Job-search" target="_blank" title="View Repository"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <h3>AI Agent Feed Search</h3>
+                    <p>An automated intelligence assistant designed to query feed listings and parse relevant software engineering roles dynamically.</p>
+                    <ul class="project-bullets">
+                        <li>Developed an automated feed search workflow using <strong>n8n</strong>, RSS feeds, and <strong>SerpAPI</strong> to collect and filter real-time updates on relevant job postings.</li>
+                        <li>Leveraged <strong>OpenAI APIs</strong> to generate concise summaries and actionable cover letters, automating document creation.</li>
+                        <li>Automated scheduled daily executions of email alerts, creating an end-to-end job discovery workflow.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>n8n</span>
+                        <span>OpenAI API</span>
+                        <span>SerpAPI</span>
+                        <span>Google Sheets</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: AI Chat Bot -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-card-header">
+                        <i data-lucide="message-square" class="project-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/RamyaMittapally/AI_chatbot" target="_blank" title="GitHub Repository"><i data-lucide="github"></i></a>
+                            <a href="https://github.com/RamyaMittapally/AI_chatbot" target="_blank" title="View Repository"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <h3>AI Chat Bot</h3>
+                    <p>A natural language processing AI chatbot featuring backend Spring Boot microservices and local model orchestration.</p>
+                    <ul class="project-bullets">
+                        <li>Developed a natural language processing AI chat bot using backend Java <strong>Spring Boot</strong> with <strong>LangChain</strong> as LLM orchestrator and <strong>Ollama</strong> for running local models.</li>
+                        <li>Integrated <strong>Hugging Face API</strong> for secondary NLP processing, optimizing bot speed and accuracy.</li>
+                        <li>Created RESTful APIs to connect frontend with microservices, resulting in a 30% reduction in server response time.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Spring Boot</span>
+                        <span>Ollama</span>
+                        <span>LangChain</span>
+                        <span>Hugging Face</span>
+                        <span>Java</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: Recipe Generator -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-card-header">
+                        <i data-lucide="utensils" class="project-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/RamyaMittapally/Recipe_Generator" target="_blank" title="GitHub Repository"><i data-lucide="github"></i></a>
+                            <a href="https://github.com/RamyaMittapally/Recipe_Generator" target="_blank" title="View Repository"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <h3>Recipe Generator</h3>
+                    <p>A full-stack, AI-powered recipe recommendation system based on user-supplied ingredients, deployed on cloud infrastructure.</p>
+                    <ul class="project-bullets">
+                        <li>Built a full stack web application to generate recipes, reducing manual search time by 50%, utilizing LLMs and ingredient parsing.</li>
+                        <li>Designed <strong>React</strong> for the UI and Java <strong>Spring Boot</strong> for managing backend API integrations.</li>
+                        <li>Integrated <strong>OpenAI API</strong> to generate cooking steps, prep times, and detailed nutritional facts.</li>
+                        <li>Configured environment-specific settings to support smooth deployment on <strong>AWS cloud</strong>.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Spring Boot</span>
+                        <span>OpenAI API</span>
+                        <span>AWS</span>
+                        <span>REST APIs</span>
+                    </div>
+                </div>
+
+                <!-- Project 4: E-Commerce Boutique -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-card-header">
+                        <i data-lucide="shopping-bag" class="project-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/RamyaMittapally/ecommerce_boutique" target="_blank" title="GitHub Repository"><i data-lucide="github"></i></a>
+                            <a href="https://github.com/RamyaMittapally/ecommerce_boutique" target="_blank" title="View Repository"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <h3>E-Commerce Boutique</h3>
+                    <p>A microservices-based, event-driven e-commerce platform incorporating ML-based personalization and real-time alerts.</p>
+                    <ul class="project-bullets">
+                        <li>Developed a personalized e-Commerce platform using ML, improving content-based filtering by 35% for tailored product recommendations.</li>
+                        <li>Architected scalable microservices using <strong>Spring Boot</strong>, <strong>Apache Kafka</strong>, and <strong>PostgreSQL</strong> to handle order processing.</li>
+                        <li>Automated order updates and alerts using Kafka scheduling and notification services, leveraging <strong>AWS</strong>.</li>
+                        <li>Conducted API load testing on AWS to validate scalability under heavy mock traffic.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Spring Boot</span>
+                        <span>Apache Kafka</span>
+                        <span>PostgreSQL</span>
+                        <span>AWS</span>
+                        <span>Machine Learning</span>
+                    </div>
+                </div>
+
+                <!-- Project 5: Receipt Processor -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-card-header">
+                        <i data-lucide="receipt" class="project-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/RamyaMittapally/receipt-processor" target="_blank" title="GitHub Repository"><i data-lucide="github"></i></a>
+                            <a href="https://github.com/RamyaMittapally/receipt-processor" target="_blank" title="View Repository"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <h3>Receipt Processor</h3>
+                    <p>A backend microservice API designed to parse receipt details and calculate rewards points based on conditional rules.</p>
+                    <ul class="project-bullets">
+                        <li>Developed a backend API microservice to parse receipt JSON data payloads and compute points based on alphanumeric properties and total costs.</li>
+                        <li>Designed and documented RESTful API endpoints for receipt processing (`/receipts/process`) and reward point lookups (`/receipts/{id}/points`).</li>
+                        <li>Created comprehensive unit tests to validate point calculation formulas, ensuring high test coverage and correct application state.</li>
+                        <li>Containerized the backend service using <strong>Docker</strong> for reproducible local development and cloud integration.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>REST APIs</span>
+                        <span>JSON Parsing</span>
+                        <span>Docker</span>
+                        <span>Unit Testing</span>
+                    </div>
+                </div>
+
+                <!-- Project 6: Smart Brain Recognition -->
+                <div class="glass-card project-card reveal">
+                    <div class="project-card-header">
+                        <i data-lucide="smile" class="project-icon"></i>
+                        <div class="project-links">
+                            <a href="https://github.com/RamyaMittapally" target="_blank" title="GitHub Profile"><i data-lucide="github"></i></a>
+                            <a href="https://github.com/RamyaMittapally" target="_blank" title="View Repository"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <h3>Smart Brain Face Recognition</h3>
+                    <p>A face recognition web application leveraging pre-trained computer vision neural networks for real-time bounding box renders.</p>
+                    <ul class="project-bullets">
+                        <li>Developed a full-stack face recognition application by integrating <strong>Clarifai REST APIs</strong> for image detection and processing.</li>
+                        <li>Implemented a <strong>React</strong> frontend and <strong>Node.js</strong> backend microservices to handle client requests.</li>
+                        <li>Used <strong>MySQL</strong> for user profiles and photo submission counters, deploying the application on <strong>Heroku</strong>.</li>
+                        <li>Validated recognition accuracy using structured test datasets and implemented <strong>Postman</strong> for API testing.</li>
+                    </ul>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>Clarifai API</span>
+                        <span>MySQL</span>
+                        <span>Heroku</span>
+                        <span>Postman</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 1rem;">Let's Connect!</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        I am currently looking for Software Engineering and Full Stack Developer opportunities. Feel free to reach out via email, phone, or connect with me on social media!
+                    </p>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon-wrapper">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <h4>Email Me</h4>
+                            <p><a href="mailto:ramya999m@gmail.com" class="gradient-text">ramya999m@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon-wrapper">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <h4>Call Me</h4>
+                            <p>737-272-8685</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-icon-wrapper">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <h4>Location</h4>
+                            <p>Malden, MA, 02148</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/RamyaMittapally" target="_blank" class="social-icon" title="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/ramyamittapally" target="_blank" class="social-icon" title="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="mailto:ramya999m@gmail.com" class="social-icon" title="Email Direct">
+                            <i data-lucide="send"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card contact-form-card reveal">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 1.5rem;">Send a Message</h3>
+                    <form action="#" id="contact-form">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Collaboration opportunity" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Hi Ramya, I'd like to talk about..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="align-self: flex-start;">
+                            Send Message <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">&copy; 2026 <span>Ramya Mittapally</span>. All rights reserved.</p>
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem;">Designed and built with modern UI aesthetics.</p>
+        </div>
+    </footer>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Core JS file -->
+    <script src="script.js"></script>
+</body>
+</html>
